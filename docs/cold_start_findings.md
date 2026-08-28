@@ -54,8 +54,7 @@ this gap suggests that building the user profile vector from past
 interactions indirectly pulls it toward the warm/popular region --
 a promising direction for future work, but not yet tested.
 
-## 3) Two-Tower: in-batch negative sampling substantially improves warm,
-   but doesn't touch cold
+## 3) Two-Tower: in-batch negative sampling substantially improves warm, but doesn't touch cold
 
 Three negative-sampling approaches from the literature were evaluated:
 
