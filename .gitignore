@@ -1,0 +1,25 @@
+# Data
+data/
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Results / logs
+results/
+*.log
+
+# Model artifacts
+*.joblib
+*.faiss
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

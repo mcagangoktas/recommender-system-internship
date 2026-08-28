@@ -1,0 +1,17 @@
+numpy
+pandas
+scipy
+scikit-learn
+joblib
+
+# For Content-based models (SBERT / BGE-M3)
+sentence-transformers
+
+# For FAISS vector-DB integration
+faiss-cpu
+
+# For Two-Stage Reranker (LightGBM)
+lightgbm
+
+# For Two-Tower / embedding hybrid models
+torch
